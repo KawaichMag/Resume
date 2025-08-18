@@ -3,12 +3,6 @@ name: Deploy to Server
 on: [push]
 
 jobs:
-  hello_message:
-    runs-on: ubuntu-latest
-    steps:
-    - name: Hello Message
-      run: echo "Hello, world!"
-
   deploy:
 
     runs-on: ubuntu-latest
@@ -16,6 +10,9 @@ jobs:
     steps:
     - uses: actions/checkout@v3
     
+    - name: Start Message
+      run: echo "Deploying to Server"
+
     - name: Deploy to Server
       uses: easingthemes/ssh-deploy@main
       with:
