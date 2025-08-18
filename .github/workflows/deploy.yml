@@ -22,8 +22,8 @@ jobs:
           REMOTE_USER: ${{ secrets.REMOTE_USER }}
           TARGET: ${{ secrets.REMOTE_TARGET }}
           SCRIPT_AFTER: |
-            whoami
-            ls -al
+            cd ${{ secrets.REMOTE_TARGET }}
+            docker stop my-resume
             docker build -t my-resume .
             docker run -d -p 80:80 my-resume
           EXCLUDE: "/dist/, /node_modules/"
