@@ -23,10 +23,10 @@ jobs:
           TARGET: ${{ secrets.REMOTE_TARGET }}
           SCRIPT_AFTER: |
             cd ${{ secrets.REMOTE_TARGET }}
-            if (docker ps -q -f name=my-resume) {
+            if [ "$(docker ps -q -f name=my-resume)" ]; then
               docker stop my-resume
               docker rm my-resume
-            }
+            fi
             docker build -t my-resume .
             docker run -d -p 80:80 my-resume
           EXCLUDE: "/dist/, /node_modules/"
