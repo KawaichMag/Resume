@@ -3,6 +3,12 @@ name: Deploy to Server
 on: [push]
 
 jobs:
+  hello_message:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Hello Message
+      run: echo "Hello, world!"
+
   deploy:
 
     runs-on: ubuntu-latest
