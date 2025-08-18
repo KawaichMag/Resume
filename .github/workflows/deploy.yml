@@ -24,6 +24,7 @@ jobs:
           SCRIPT_AFTER: |
             cd ${{ secrets.REMOTE_TARGET }}
             docker stop my-resume
+            docker rm my-resume
             docker build -t my-resume .
             docker run -d -p 80:80 my-resume
           EXCLUDE: "/dist/, /node_modules/"
