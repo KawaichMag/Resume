@@ -24,9 +24,14 @@ jobs:
           SCRIPT_AFTER: |
             cd ${{ secrets.REMOTE_TARGET }}
             if [ "$(docker ps -q -f name=my-resume)" ]; then
+              echo "=============== Docker container is already running ================"
               docker stop my-resume
               docker rm my-resume
+              echo "=============== Docker container stopped and removed ================"
             fi
+            echo "=============== Building Docker image ================"
             docker build -t my-resume .
+            echo "=============== Running Docker container ================"
             docker run -d -p 80:80 my-resume
+            echo "=============== Docker container running ================"
           EXCLUDE: "/dist/, /node_modules/"
