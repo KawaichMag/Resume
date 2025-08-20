@@ -1,0 +1,84 @@
+.main-tab {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+/* Profile card styles */
+
+.profile-card {
+    position: relative;
+    top: 0px;
+    left: 0px;
+    width: 600px;
+    height: 300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+    padding: 10px;
+    margin: 15px;
+    border: 3px solid #332F21;
+    border-radius: 15px;
+    background-color: #B39E62;
+
+    .image-container {
+        min-width: 300px;
+        height: 300px;
+        overflow: hidden;
+        border: 3px solid #332F21;
+        border-radius: 15px;
+    }
+
+    .image-container img {
+        width: 300px;
+        margin-top: -50px;
+    }
+
+}
+
+/* Skills cards styles */
+
+.skills-block {
+    display: flex;
+    flex-direction: row;
+}
+
+.skills-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+    min-width: 200px;
+    padding: 10px;
+    margin: 15px;
+    border: 3px solid #332F21;
+    border-radius: 15px;
+    background-color: #B39E62;
+}
+
+/* Common styles for data tables etc */
+
+.data-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    padding: 15px;
+}
+
+.data-title {
+    width: 100%;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0;
+    border-bottom: 3px dotted #332F21;
+}
+
+.data-table {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
